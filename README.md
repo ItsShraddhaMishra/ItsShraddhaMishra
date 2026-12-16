@@ -65,11 +65,11 @@
 
 | Paper | Year | Citations |
 |---|---:|---:|
-| [QSurfNet: a hybrid quantum convolutional neural network for surface defect recognition: S. Mishra, C.-Y. Tsai](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O5pkUdUAAAAJ&citation_for_view=O5pkUdUAAAAJ:9yKSN-GCB0IC) | 2023 | 25 |
+| [QSurfNet: a hybrid quantum convolutional neural network for surface defect recognition: S. Mishra, C.-Y. Tsai](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O5pkUdUAAAAJ&citation_for_view=O5pkUdUAAAAJ:9yKSN-GCB0IC) | 2023 | 26 |
 | [Design of superior parameterized quantum circuits for quantum image classification](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O5pkUdUAAAAJ&citation_for_view=O5pkUdUAAAAJ:d1gkVwhDpl0C) | 2022 | 6 |
 | [QSurfNet: 用於表面缺陷識別的混合量子卷積神經網絡.](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=O5pkUdUAAAAJ&citation_for_view=O5pkUdUAAAAJ:qjMakFHDy7sC) | 2022 | 0 |
 
-_Updated automatically from Google Scholar: 2026-12-12T14:46:13+00:00._
+_Updated automatically from Google Scholar: 2026-12-16T06:08:16+00:00._
 
 <!-- PUBLICATIONS:END -->
 <br>
