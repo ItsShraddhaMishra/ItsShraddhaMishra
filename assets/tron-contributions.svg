@@ -593,50 +593,46 @@
     <rect x="249.56" y="188.33"
           width="12.48" height="12.48"
           rx="2.4"
-          fill="#1c0028"
-          fill-opacity="0.18"
+          fill="#100014"
+          fill-opacity="0.10"
           stroke="#b026ff"
-          stroke-opacity="0.84"
+          stroke-opacity="0.28"
           stroke-width="0.9"
           >
-      <title>2026-12-01: 0 contributions</title>
+      <title>No date</title>
     </rect>
-
-    <text x="267.66"
-          y="198.07"
-          text-anchor="start"
-          font-family="JetBrains Mono, Consolas, monospace"
-          font-size="12.00"
-          font-weight="700"
-          fill="#d8c7ff"
-          opacity="0.88">1</text>
 
 
 
     <rect x="249.56" y="218.05"
           width="12.48" height="12.48"
           rx="2.4"
-          fill="#4a0706"
-          fill-opacity="0.62"
-          stroke="#4a0706"
-          stroke-opacity="0.84"
+          fill="#100014"
+          fill-opacity="0.10"
+          stroke="#b026ff"
+          stroke-opacity="0.28"
           stroke-width="0.9"
-          filter="url(#gridCellGlow)">
-      <title>2026-12-02: 4 contributions</title>
+          >
+      <title>No date</title>
     </rect>
-
-    <text x="267.66"
-          y="227.78"
-          text-anchor="start"
-          font-family="JetBrains Mono, Consolas, monospace"
-          font-size="12.00"
-          font-weight="700"
-          fill="#d8c7ff"
-          opacity="0.88">2</text>
 
 
 
     <rect x="249.56" y="247.76"
+          width="12.48" height="12.48"
+          rx="2.4"
+          fill="#100014"
+          fill-opacity="0.10"
+          stroke="#b026ff"
+          stroke-opacity="0.28"
+          stroke-width="0.9"
+          >
+      <title>No date</title>
+    </rect>
+
+
+
+    <rect x="249.56" y="277.47"
           width="12.48" height="12.48"
           rx="2.4"
           fill="#1c0028"
@@ -645,30 +641,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-03: 0 contributions</title>
-    </rect>
-
-    <text x="267.66"
-          y="257.49"
-          text-anchor="start"
-          font-family="JetBrains Mono, Consolas, monospace"
-          font-size="12.00"
-          font-weight="700"
-          fill="#d8c7ff"
-          opacity="0.88">3</text>
-
-
-
-    <rect x="249.56" y="277.47"
-          width="12.48" height="12.48"
-          rx="2.4"
-          fill="#120202"
-          fill-opacity="0.18"
-          stroke="#120202"
-          stroke-opacity="0.84"
-          stroke-width="0.9"
-          filter="url(#gridCellGlow)">
-      <title>2026-12-04: 1 contributions</title>
+      <title>2027-01-01: 0 contributions</title>
     </rect>
 
     <text x="267.66"
@@ -678,7 +651,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">4</text>
+          opacity="0.88">1</text>
 
 
 
@@ -691,7 +664,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-05: 0 contributions</title>
+      <title>2027-01-02: 0 contributions</title>
     </rect>
 
     <text x="267.66"
@@ -701,7 +674,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">5</text>
+          opacity="0.88">2</text>
 
 
 
@@ -714,7 +687,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-06: 0 contributions</title>
+      <title>2027-01-03: 0 contributions</title>
     </rect>
 
     <text x="267.66"
@@ -724,7 +697,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">6</text>
+          opacity="0.88">3</text>
 
 
 
@@ -737,7 +710,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-07: 0 contributions</title>
+      <title>2027-01-04: 0 contributions</title>
     </rect>
 
     <text x="423.26"
@@ -747,20 +720,20 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">7</text>
+          opacity="0.88">4</text>
 
 
 
     <rect x="405.16" y="188.33"
           width="12.48" height="12.48"
           rx="2.4"
-          fill="#120202"
+          fill="#1c0028"
           fill-opacity="0.18"
-          stroke="#120202"
+          stroke="#b026ff"
           stroke-opacity="0.84"
           stroke-width="0.9"
-          filter="url(#gridCellGlow)">
-      <title>2026-12-08: 1 contributions</title>
+          >
+      <title>2027-01-05: 0 contributions</title>
     </rect>
 
     <text x="423.26"
@@ -770,7 +743,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">8</text>
+          opacity="0.88">5</text>
 
 
 
@@ -783,7 +756,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-09: 0 contributions</title>
+      <title>2027-01-06: 0 contributions</title>
     </rect>
 
     <text x="423.26"
@@ -793,7 +766,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">9</text>
+          opacity="0.88">6</text>
 
 
 
@@ -806,7 +779,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-10: 0 contributions</title>
+      <title>2027-01-07: 0 contributions</title>
     </rect>
 
     <text x="423.26"
@@ -816,7 +789,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">10</text>
+          opacity="0.88">7</text>
 
 
 
@@ -829,7 +802,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-11: 0 contributions</title>
+      <title>2027-01-08: 0 contributions</title>
     </rect>
 
     <text x="423.26"
@@ -839,7 +812,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">11</text>
+          opacity="0.88">8</text>
 
 
 
@@ -852,7 +825,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-12: 0 contributions</title>
+      <title>2027-01-09: 0 contributions</title>
     </rect>
 
     <text x="423.26"
@@ -862,7 +835,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">12</text>
+          opacity="0.88">9</text>
 
 
 
@@ -875,7 +848,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-13: 0 contributions</title>
+      <title>2027-01-10: 0 contributions</title>
     </rect>
 
     <text x="423.26"
@@ -885,7 +858,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">13</text>
+          opacity="0.88">10</text>
 
 
 
@@ -898,7 +871,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-14: 0 contributions</title>
+      <title>2027-01-11: 0 contributions</title>
     </rect>
 
     <text x="578.86"
@@ -908,7 +881,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">14</text>
+          opacity="0.88">11</text>
 
 
 
@@ -921,7 +894,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-15: 0 contributions</title>
+      <title>2027-01-12: 0 contributions</title>
     </rect>
 
     <text x="578.86"
@@ -931,7 +904,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">15</text>
+          opacity="0.88">12</text>
 
 
 
@@ -944,7 +917,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-16: 0 contributions</title>
+      <title>2027-01-13: 0 contributions</title>
     </rect>
 
     <text x="578.86"
@@ -954,7 +927,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">16</text>
+          opacity="0.88">13</text>
 
 
 
@@ -967,7 +940,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-17: 0 contributions</title>
+      <title>2027-01-14: 0 contributions</title>
     </rect>
 
     <text x="578.86"
@@ -977,7 +950,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">17</text>
+          opacity="0.88">14</text>
 
 
 
@@ -990,7 +963,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-18: 0 contributions</title>
+      <title>2027-01-15: 0 contributions</title>
     </rect>
 
     <text x="578.86"
@@ -1000,7 +973,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">18</text>
+          opacity="0.88">15</text>
 
 
 
@@ -1013,7 +986,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-19: 0 contributions</title>
+      <title>2027-01-16: 0 contributions</title>
     </rect>
 
     <text x="578.86"
@@ -1023,7 +996,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">19</text>
+          opacity="0.88">16</text>
 
 
 
@@ -1036,7 +1009,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-20: 0 contributions</title>
+      <title>2027-01-17: 0 contributions</title>
     </rect>
 
     <text x="578.86"
@@ -1046,7 +1019,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">20</text>
+          opacity="0.88">17</text>
 
 
 
@@ -1059,7 +1032,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-21: 0 contributions</title>
+      <title>2027-01-18: 0 contributions</title>
     </rect>
 
     <text x="734.46"
@@ -1069,7 +1042,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">21</text>
+          opacity="0.88">18</text>
 
 
 
@@ -1082,7 +1055,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-22: 0 contributions</title>
+      <title>2027-01-19: 0 contributions</title>
     </rect>
 
     <text x="734.46"
@@ -1092,7 +1065,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">22</text>
+          opacity="0.88">19</text>
 
 
 
@@ -1105,7 +1078,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-23: 0 contributions</title>
+      <title>2027-01-20: 0 contributions</title>
     </rect>
 
     <text x="734.46"
@@ -1115,7 +1088,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">23</text>
+          opacity="0.88">20</text>
 
 
 
@@ -1128,7 +1101,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-24: 0 contributions</title>
+      <title>2027-01-21: 0 contributions</title>
     </rect>
 
     <text x="734.46"
@@ -1138,7 +1111,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">24</text>
+          opacity="0.88">21</text>
 
 
 
@@ -1151,7 +1124,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-25: 0 contributions</title>
+      <title>2027-01-22: 0 contributions</title>
     </rect>
 
     <text x="734.46"
@@ -1161,7 +1134,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">25</text>
+          opacity="0.88">22</text>
 
 
 
@@ -1174,7 +1147,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-26: 0 contributions</title>
+      <title>2027-01-23: 0 contributions</title>
     </rect>
 
     <text x="734.46"
@@ -1184,7 +1157,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">26</text>
+          opacity="0.88">23</text>
 
 
 
@@ -1197,7 +1170,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-27: 0 contributions</title>
+      <title>2027-01-24: 0 contributions</title>
     </rect>
 
     <text x="734.46"
@@ -1207,7 +1180,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">27</text>
+          opacity="0.88">24</text>
 
 
 
@@ -1220,7 +1193,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-28: 0 contributions</title>
+      <title>2027-01-25: 0 contributions</title>
     </rect>
 
     <text x="890.06"
@@ -1230,7 +1203,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">28</text>
+          opacity="0.88">25</text>
 
 
 
@@ -1243,7 +1216,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-29: 0 contributions</title>
+      <title>2027-01-26: 0 contributions</title>
     </rect>
 
     <text x="890.06"
@@ -1253,20 +1226,20 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">29</text>
+          opacity="0.88">26</text>
 
 
 
     <rect x="871.96" y="218.05"
           width="12.48" height="12.48"
           rx="2.4"
-          fill="#4a0706"
-          fill-opacity="0.62"
-          stroke="#4a0706"
+          fill="#1c0028"
+          fill-opacity="0.18"
+          stroke="#b026ff"
           stroke-opacity="0.84"
           stroke-width="0.9"
-          filter="url(#gridCellGlow)">
-      <title>2026-12-30: 5 contributions</title>
+          >
+      <title>2027-01-27: 0 contributions</title>
     </rect>
 
     <text x="890.06"
@@ -1276,7 +1249,7 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">30</text>
+          opacity="0.88">27</text>
 
 
 
@@ -1289,7 +1262,7 @@
           stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>2026-12-31: 0 contributions</title>
+      <title>2027-01-28: 0 contributions</title>
     </rect>
 
     <text x="890.06"
@@ -1299,54 +1272,81 @@
           font-size="12.00"
           font-weight="700"
           fill="#d8c7ff"
-          opacity="0.88">31</text>
+          opacity="0.88">28</text>
 
 
 
     <rect x="871.96" y="277.47"
           width="12.48" height="12.48"
           rx="2.4"
-          fill="#100014"
-          fill-opacity="0.10"
+          fill="#1c0028"
+          fill-opacity="0.18"
           stroke="#b026ff"
-          stroke-opacity="0.28"
+          stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>No date</title>
+      <title>2027-01-29: 0 contributions</title>
     </rect>
+
+    <text x="890.06"
+          y="287.21"
+          text-anchor="start"
+          font-family="JetBrains Mono, Consolas, monospace"
+          font-size="12.00"
+          font-weight="700"
+          fill="#d8c7ff"
+          opacity="0.88">29</text>
 
 
 
     <rect x="871.96" y="307.19"
           width="12.48" height="12.48"
           rx="2.4"
-          fill="#100014"
-          fill-opacity="0.10"
+          fill="#1c0028"
+          fill-opacity="0.18"
           stroke="#b026ff"
-          stroke-opacity="0.28"
+          stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>No date</title>
+      <title>2027-01-30: 0 contributions</title>
     </rect>
+
+    <text x="890.06"
+          y="316.92"
+          text-anchor="start"
+          font-family="JetBrains Mono, Consolas, monospace"
+          font-size="12.00"
+          font-weight="700"
+          fill="#d8c7ff"
+          opacity="0.88">30</text>
 
 
 
     <rect x="871.96" y="336.90"
           width="12.48" height="12.48"
           rx="2.4"
-          fill="#100014"
-          fill-opacity="0.10"
+          fill="#1c0028"
+          fill-opacity="0.18"
           stroke="#b026ff"
-          stroke-opacity="0.28"
+          stroke-opacity="0.84"
           stroke-width="0.9"
           >
-      <title>No date</title>
+      <title>2027-01-31: 0 contributions</title>
     </rect>
+
+    <text x="890.06"
+          y="346.64"
+          text-anchor="start"
+          font-family="JetBrains Mono, Consolas, monospace"
+          font-size="12.00"
+          font-weight="700"
+          fill="#d8c7ff"
+          opacity="0.88">31</text>
 
 </g>
   <g id="currentDateFlash">
     
-    <rect x="869.96" y="245.76"
+    <rect x="247.56" y="275.47"
           width="16.48"
           height="16.48"
           rx="3.4"
@@ -1390,7 +1390,7 @@
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="12"
         font-weight="700"
-        fill="#ffffff">2025</text>
+        fill="#ffffff">2026</text>
 
 
   <rect x="1038" y="150"
@@ -1406,7 +1406,7 @@
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="12"
         font-weight="700"
-        fill="#ffffff">2026</text>
+        fill="#ffffff">2027</text>
 
   
   <rect x="92" y="430"
@@ -1422,12 +1422,12 @@
   <rect x="97.0" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
-        stroke-width="1.0"
+        fill="#061827"
+        fill-opacity="0.34"
+        stroke="#00e5ff"
+        stroke-width="2.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#blueGlow)"/>
   <text x="129.91666666666666" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
@@ -1440,199 +1440,265 @@
   <rect x="172.83333333333331" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="205.74999999999997" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Feb</text>
+        opacity="0.45">Feb</text>
+
+
+  <path d="M 180.83333333333331 466 H 230.66666666666663"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="248.66666666666666" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="281.5833333333333" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Mar</text>
+        opacity="0.45">Mar</text>
+
+
+  <path d="M 256.66666666666663 466 H 306.5"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="324.5" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="357.4166666666667" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Apr</text>
+        opacity="0.45">Apr</text>
+
+
+  <path d="M 332.5 466 H 382.3333333333333"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="400.3333333333333" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="433.25" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">May</text>
+        opacity="0.45">May</text>
+
+
+  <path d="M 408.3333333333333 466 H 458.16666666666663"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="476.16666666666663" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="509.0833333333333" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Jun</text>
+        opacity="0.45">Jun</text>
+
+
+  <path d="M 484.16666666666663 466 H 534.0"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="552.0" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="584.9166666666666" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Jul</text>
+        opacity="0.45">Jul</text>
+
+
+  <path d="M 560.0 466 H 609.8333333333334"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="627.8333333333333" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="660.7499999999999" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Aug</text>
+        opacity="0.45">Aug</text>
+
+
+  <path d="M 635.8333333333333 466 H 685.6666666666666"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="703.6666666666666" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="736.5833333333333" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Sep</text>
+        opacity="0.45">Sep</text>
+
+
+  <path d="M 711.6666666666666 466 H 761.5"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="779.5" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="812.4166666666666" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Oct</text>
+        opacity="0.45">Oct</text>
+
+
+  <path d="M 787.5 466 H 837.3333333333334"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="855.3333333333333" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#1a0400"
-        fill-opacity="0.18"
-        stroke="#ff3131"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
         stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#redGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="888.2499999999999" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Nov</text>
+        opacity="0.45">Nov</text>
+
+
+  <path d="M 863.3333333333333 466 H 913.1666666666666"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
 
   <rect x="931.1666666666666" y="440"
         width="65.83333333333333" height="34"
         rx="5"
-        fill="#061827"
-        fill-opacity="0.34"
-        stroke="#00e5ff"
-        stroke-width="2.0"
+        fill="#14001f"
+        fill-opacity="0.10"
+        stroke="#d86cff"
+        stroke-width="1.0"
         stroke-opacity="0.86"
-        filter="url(#blueGlow)"/>
+        filter="url(#violetGlow)"/>
   <text x="964.0833333333333" y="461.0"
         text-anchor="middle"
         font-family="JetBrains Mono, Consolas, monospace"
         font-size="10"
         font-weight="700"
         fill="#ffffff"
-        opacity="1">Dec</text>
+        opacity="0.45">Dec</text>
+
+
+  <path d="M 939.1666666666666 466 H 989.0"
+        stroke="#b026ff"
+        stroke-width="1"
+        stroke-opacity="0.65"/>
 
   
   <g id="spectrumLegend" class="lineFlow">
